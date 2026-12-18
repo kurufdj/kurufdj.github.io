@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141b24">
+<meta name="description" content="KÜRÜF — Techno · House. Raw · Hardgroove · Hypnotic. Tech · Bass · Progressive.">
+<title>KÜRÜF</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--white:#faf8f3;--bg:#141b24}
+body{margin:0;background:var(--bg);color:var(--white);font-family:"Century Gothic","Avenir Next","Montserrat",Arial,sans-serif}
+.cover{position:relative;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:46% 54%;isolation:isolate;overflow:hidden;background:var(--bg)}
+.visual{position:relative;min-width:0;min-height:100%;grid-column:2;grid-row:1;align-self:stretch}
+.visual img{display:block;width:100%;height:100%;position:absolute;object-fit:cover;object-position:center 45%}
+.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(20,27,36,.75) 5%,rgba(20,27,36,.16) 22%,transparent 42%);pointer-events:none}
+.identity{position:relative;z-index:1;grid-column:1;grid-row:1;align-self:center;justify-self:center;width:calc(100% - 64px);max-width:530px;text-align:center;padding:32px 0;margin-left:10%}
+.logo{display:block;width:100%;height:auto;margin:0 auto 34px}
+.genres{display:flex;flex-direction:column;gap:12px;margin:0;font-size:clamp(12px,1.27vw,19px);font-weight:400;line-height:1.55;letter-spacing:.18em;text-transform:uppercase}
+.genres span{display:block}
+.socials{display:flex;justify-content:center;align-items:center;gap:25px;margin-top:27px}
+.social{width:44px;height:44px;display:grid;place-items:center;color:inherit;text-decoration:none;transition:opacity .2s,transform .2s}
+.social svg{width:28px;height:28px;display:block;fill:currentColor}
+.social.sc svg{width:37px}
+.social.ra svg{width:32px}
+.social[href]:hover,.social[href]:focus-visible{opacity:.72;transform:translateY(-2px)}
+.social[href]:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(min-width:1500px){.identity{max-width:620px}.logo{margin-bottom:40px}}
+@media(max-width:700px){
+.cover{display:block;min-height:100svh}
+.visual{position:absolute;inset:0;z-index:-1}
+.visual img{object-fit:cover;object-position:center bottom}
+.visual:after{background:linear-gradient(180deg,rgba(17,24,31,.64),rgba(17,24,31,.30) 25%,transparent 45%)}
+.identity{margin:0 auto;width:min(78%,450px);padding:clamp(38px,6.8svh,78px) 0 0}
+.logo{margin-bottom:18px}
+.genres{font-size:clamp(10px,2.7vw,15px);gap:5px;letter-spacing:.14em}
+.socials{margin-top:13px;gap:19px}
+.social{width:38px;height:38px}
+.social svg{width:23px;height:23px}
+.social.sc svg{width:32px}.social.ra svg{width:28px}
+}
+@media(max-width:700px) and (max-height:620px){.identity{padding-top:24px;width:min(70%,320px)}.logo{margin-bottom:10px}.socials{margin-top:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* About Me */
+.about{background:var(--bg);padding:clamp(64px,9vw,132px) 28px}
+.about-inner{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:minmax(0,0.84fr) minmax(0,1.16fr);gap:clamp(42px,8vw,112px);align-items:center}
+.about-photo{display:block;width:100%;height:auto;border-radius:10px}
+.about-copy h2{margin:0 0 32px;font-size:clamp(24px,3vw,40px);font-weight:700;line-height:1.2;letter-spacing:.15em;text-transform:uppercase}
+.about-copy p{margin:0 0 20px;font-size:clamp(16px,1.25vw,19px);line-height:1.8;font-weight:400;letter-spacing:.015em;color:rgba(250,248,243,.9)}
+.about-copy p:last-child{margin-bottom:0}
+@media(max-width:700px){.about{padding:62px 26px 72px}.about-inner{grid-template-columns:1fr;gap:32px;max-width:440px}.about-photo{width:min(100%,350px);margin:0 auto}.about-copy h2{margin-bottom:22px;font-size:28px}.about-copy p{line-height:1.75}}
+/* Sound */
+.sound{max-width:1100px;margin:0 auto;padding:38px 24px 70px}
+.sound-title{margin:0 0 28px;font-size:clamp(36px,6vw,54px);font-weight:700;line-height:1.2;letter-spacing:.15em}
+.sound-genre{font-size:clamp(18px,3vw,23px);font-weight:700;line-height:1.2;letter-spacing:.15em;color:#d0d0d0;margin:24px 0 12px}
+.sound-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:12px 0 30px}
+.sound-card{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.sound-card>a:first-child{display:block;width:100%}
+.sound-card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:8px;background:#151515}
+.sound-card h4{font:700 13px/1.35 Arial,sans-serif;letter-spacing:0;text-transform:uppercase;width:100%;margin:0;overflow-wrap:anywhere}
+.sound-link{font:400 12px/1.6 Arial,sans-serif;color:#bcbcbc;text-underline-offset:3px;margin-top:auto}
+.sound-link:hover{color:white}
+.music-videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin:16px 0 36px}
+.music-videos iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0}
+.music-videos h4{font-size:1rem;margin:10px 0;width:100%;text-transform:uppercase}
+.video-label{display:flex;align-items:center;gap:6px;color:#ff4040;font:700 12px/1.4 Arial,sans-serif;margin:0 0 8px}
+.video-label svg{width:16px;height:12px;fill:currentColor}
+@media(max-width:650px){.sound-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.sound-card h4{font-size:12px}}
+
+/* Dates and event history */
+.dates{max-width:1100px;margin:0 auto;padding:38px 24px 84px}
+.dates h2{margin:0 0 28px;font-size:clamp(28px,5vw,46px);font-weight:700;line-height:1.2;letter-spacing:.15em}
+.event-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 18px}
+.event-grid+.dates-heading{margin-top:64px}
+.event-item{display:grid;grid-template-columns:52px minmax(0,1fr);align-content:start;column-gap:9px;row-gap:4px;padding:12px 0;border-bottom:1px solid rgba(250,248,243,.22);font:400 14px/1.35 Arial,sans-serif}
+.event-item time{grid-column:1/-1;color:#bcbcbc;font-size:12px}
+.event-flyer{grid-column:1;grid-row:2/5;align-self:start;display:block;width:52px}
+.event-flyer img{display:block;width:52px;height:70px;object-fit:contain;object-position:center top;border-radius:3px}
+.event-item h3{margin:0;font:700 14px/1.35 Arial,sans-serif;overflow-wrap:anywhere;grid-column:2}
+.event-venue{margin:0;color:#d0d0d0;font-size:12px;grid-column:2}
+.event-link{font-size:12px;color:#bcbcbc;text-underline-offset:3px;grid-column:2;justify-self:start}
+.event-link:hover{color:#fff}
+@media(max-width:950px){.event-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.event-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dates{padding:38px 24px 68px}.event-grid+.dates-heading{margin-top:52px}.event-item{grid-template-columns:44px minmax(0,1fr);column-gap:7px}.event-flyer,.event-flyer img{width:44px}.event-flyer img{height:60px}.event-item h3{font-size:13px}}
+
+/* Upcoming dates — full-width photograph */
+.upcoming-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:10px;display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(390px,48vw,560px);padding:clamp(24px,4vw,48px)}
+.upcoming-hero .events-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:-2}
+.upcoming-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,12,16,.56) 0%,rgba(8,12,16,.05) 32%,rgba(8,12,16,.07) 47%,rgba(8,12,16,.83) 77%,rgba(8,12,16,.95) 100%)}
+.upcoming-hero h2{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.upcoming-hero #upcoming{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(88px,15vw,260px)}
+.upcoming-hero .event-item{border-color:rgba(255,255,255,.32)}
+.upcoming-hero .event-item h3{color:#fff}
+.upcoming-hero .event-item time,.upcoming-hero .event-venue,.upcoming-hero .event-link{color:#e7e7e7}
+.dates .past-heading{margin-top:64px}
+@media(max-width:700px){.upcoming-hero{min-height:450px;padding:24px 18px}.upcoming-hero .events-photo{object-position:68% center}.upcoming-hero #upcoming{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;margin-top:100px}.dates .past-heading{margin-top:48px}}
+@media(max-width:380px){.upcoming-hero #upcoming{grid-template-columns:1fr;margin-top:90px}}
+.event-item.no-flyer{grid-template-columns:1fr}.event-item.no-flyer h3,.event-item.no-flyer .event-venue{grid-column:1}
+
+/* Booking and other projects */
+#booking{max-width:1100px;margin:0 auto;padding:0 24px 24px}
+#booking .booking-photo-frame{aspect-ratio:1536/1320}
+#booking .booking-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+#booking h2{font-size:clamp(23px,3vw,36px);font-weight:700;letter-spacing:.15em;line-height:1.15;color:var(--white)}
+#other-projects{text-shadow:0 2px 6px rgba(0,0,0,.8)}
+#booking .social-icon{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;width:42px;height:42px;color:var(--white);text-decoration:none;transition:opacity .2s}
+#booking .social-icon svg{width:32px;height:32px}
+#booking .social-icon:hover,#booking .social-icon:focus-visible{opacity:.7}
+#booking a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+footer{text-align:center;color:#bcbcbc;font:400 12px/1.5 Arial,sans-serif;padding:12px 24px 32px}
+@media(max-width:700px){#booking .social-icon{width:34px;height:34px}#booking .social-icon svg{width:26px;height:26px}}
+</style>
+</head>
+<body>
+<main aria-label="KÜRÜF artist homepage">
+<div class="cover">
+<div class="visual"><img src="kuruf-cover.png" alt="KÜRÜF performing behind the decks"></div>
+<div class="identity">
+<h1 style="margin:0"><img class="logo" src="kuruf-logo.png" alt="KÜRÜF"></h1>
+<p class="genres"><span>TECHNO · HOUSE</span><span>RAW · HARDGROOVE · HYPNOTIC</span><span>TECH · BASS · PROGRESSIVE</span></p>
+<div class="socials" aria-label="Social profiles">
+<a class="social" aria-label="Instagram" title="Instagram" href="https://www.instagram.com/kurufdj/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7" fill="none"/><circle cx="12" cy="12" r="4.25" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.4" cy="6.8" r="1.1"/></svg></a>
+<a class="social sc" aria-label="SoundCloud" title="SoundCloud" href="https://soundcloud.com/marcos-m-332433031" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 34 24" aria-hidden="true"><path d="M1 14h1v5H1zm2-3h1v9H3zm2-2h1v11H5zm2 1h1v10H7zm2-3h1v13H9zm2-2h1v15h-1zm2-1h1v16h-1zm2-1h1v17h-1zm3 0c6-1 10 3 10 8a4.5 4.5 0 1 1 1 9H18z"/></svg></a>
+<a class="social ra" aria-label="Resident Advisor" title="Resident Advisor" href="https://es.ra.co/dj/kuruf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 34 24" aria-hidden="true"><path d="M1 5h10c4.2 0 6.4 2.3 6.4 5.2 0 2.7-1.6 4.1-3.8 4.8l5 4H12l-5.7-7H4v7H1zm3 3v3h6.9c1.8 0 2.6-.4 2.6-1.5S12.7 8 10.9 8zM23 5h4.5L34 19h-4.3l-1.6-3.6h-6.5L20 19h-4.2zm0 7.1h3.8L25 8z"/></svg></a>
+</div>
+</div>
+</div>
+<section class="about" aria-labelledby="about-title">
+<div class="about-inner">
+<img class="about-photo" src="kuruf-profile.png" alt="Portrait of KÜRÜF beside an industrial metal door" loading="lazy" width="1006" height="1520">
+<div class="about-copy">
+<h2 id="about-title">ABOUT ME</h2>
+<p>KÜRÜF is an Argentine DJ based in Berlin, with roots in Patagonia.</p>
+<p>His sound moves between raw techno, hypnotic rhythms and hardgroove, built around driving percussion, repetitive patterns and deep grooves. With a focus on energy and atmosphere, his sets explore different shades of underground electronic music, always keeping the dancefloor at the center.</p>
+<p>His name comes from the Mapuche word for wind, a connection to the landscapes and identity of the place he comes from.</p>
+</div>
+</div>
+</section>
+<section class="sound" id="sound" aria-labelledby="sound-title">
+<h2 class="sound-title" id="sound-title">SOUND</h2>
+<h3 class="sound-genre">TECHNO</h3>
+<div class="sound-grid">
+<article class="sound-card"><a href="https://soundcloud.com/logia-sound-collective/logicast045-ku-ru-f" target="_blank" rel="noopener noreferrer" aria-label="LOGICAST045 - KÜRÜF"><img src="https://i1.sndcdn.com/artworks-0SzQ7hybu3ZNiVIl-O3zEfQ-t500x500.jpg" loading="lazy" width="500" height="500" alt="LOGICAST045 - KÜRÜF"></a><h4>LOGICAST045 - KÜRÜF</h4><a class="sound-link" href="https://soundcloud.com/logia-sound-collective/logicast045-ku-ru-f" target="_blank" rel="noopener noreferrer">SoundCloud</a></article>
+<article class="sound-card"><a href="https://soundcloud.com/marcos-m-332433031/kueruef-at-sensorium-berlin-20" target="_blank" rel="noopener noreferrer" aria-label="KÜRÜF AT @SENSORIUM | BERLIN"><img src="https://i1.sndcdn.com/artworks-UX0MIQh0TQPf5og1-J282hw-t500x500.jpg" loading="lazy" width="500" height="500" alt="KÜRÜF AT @SENSORIUM | BERLIN"></a><h4>KÜRÜF AT @SENSORIUM | BERLIN</h4><a class="sound-link" href="https://soundcloud.com/marcos-m-332433031/kueruef-at-sensorium-berlin-20" target="_blank" rel="noopener noreferrer">SoundCloud</a></article>
+<article class="sound-card"><a href="https://soundcloud.com/marcos-m-332433031/kueruef-at-sssmile-12-11" target="_blank" rel="noopener noreferrer" aria-label="KÜRÜF AT @SSSMILE | KITKAT SYMBIOTIKKA AFTERHOUR | BERLIN"><img src="https://i1.sndcdn.com/artworks-38iLbKe2PelzAzyM-wBIuzw-t500x500.jpg" loading="lazy" width="500" height="500" alt="KÜRÜF AT @SSSMILE | KITKAT SYMBIOTIKKA AFTERHOUR | BERLIN"></a><h4>KÜRÜF AT @SSSMILE | KITKAT SYMBIOTIKKA AFTERHOUR | BERLIN</h4><a class="sound-link" href="https://soundcloud.com/marcos-m-332433031/kueruef-at-sssmile-12-11" target="_blank" rel="noopener noreferrer">SoundCloud</a></article>
+<article class="sound-card"><a href="https://soundcloud.com/marcos-m-332433031/kitkat-symbiotikka-afterhour" target="_blank" rel="noopener noreferrer" aria-label="KITKAT SYMBIOTIKKA AFTERHOUR @SSSMILE AT PRISMA, BERLIN"><img src="https://i1.sndcdn.com/artworks-D0DXDUPqgJTOvBPf-IZa11w-t500x500.jpg" loading="lazy" width="500" height="500" alt="KITKAT SYMBIOTIKKA AFTERHOUR @SSSMILE AT PRISMA, BERLIN"></a><h4>KITKAT SYMBIOTIKKA AFTERHOUR @SSSMILE AT PRISMA, BERLIN</h4><a class="sound-link" href="https://soundcloud.com/marcos-m-332433031/kitkat-symbiotikka-afterhour" target="_blank" rel="noopener noreferrer">SoundCloud</a></article>
+<article class="sound-card"><a href="https://soundcloud.com/marcos-m-332433031/ku-ru-f-hardgroove-hypnotic" target="_blank" rel="noopener noreferrer" aria-label="KÜRÜF HARDGROOVE/HYPNOTIC SET AT @PRISMA BERLIN"><img src="https://i1.sndcdn.com/artworks-WHY1v0x8Hm9vBdJg-mYtI6A-t500x500.jpg" loading="lazy" width="500" height="500" alt="KÜRÜF HARDGROOVE/HYPNOTIC SET AT @PRISMA BERLIN"></a><h4>KÜRÜF HARDGROOVE/HYPNOTIC SET AT @PRISMA BERLIN</h4><a class="sound-link" href="https://soundcloud.com/marcos-m-332433031/ku-ru-f-hardgroove-hypnotic" target="_blank" rel="noopener noreferrer">SoundCloud</a></article>
+<article class="sound-card"><a href="https://soundcloud.com/marcos-m-332433031/ku-ru-f-hypnoitc-hardgroove" target="_blank" rel="noopener noreferrer" aria-label="KÜRÜF HYPNOTIC/HARDGROOVE SET | BERLIN"><img src="https://i1.sndcdn.com/artworks-8UZ3HJluv9uO0yQ0-mQ1ISQ-t500x500.jpg" loading="lazy" width="500" height="500" alt="KÜRÜF HYPNOTIC/HARDGROOVE SET | BERLIN"></a><h4>KÜRÜF HYPNOTIC/HARDGROOVE SET | BERLIN</h4><a class="sound-link" href="https://soundcloud.com/marcos-m-332433031/ku-ru-f-hypnoitc-hardgroove" target="_blank" rel="noopener noreferrer">SoundCloud</a></article>
+</div>
+<div class="music-videos">
+<article>
+<p class="video-label"><svg viewBox="0 0 16 12" aria-hidden="true"><path d="M1 0l11 6-11 6z"/></svg>YOUTUBE</p>
+<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/T2oQEznapYg?start=268" title="KÜRÜF | HYPNOTIC/HARDGROOVE SET | BERLIN" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<h4>KÜRÜF | HYPNOTIC/HARDGROOVE SET | BERLIN</h4>
+</article>
+<article>
+<p class="video-label"><svg viewBox="0 0 16 12" aria-hidden="true"><path d="M1 0l11 6-11 6z"/></svg>YOUTUBE</p>
+<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/CR2OBMIHhqY" title="KÜRÜF - ANTRAX 226" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<h4>KÜRÜF - ANTRAX 226</h4>
+</article>
+</div>
+<h3 class="sound-genre">HOUSE</h3>
+<div class="sound-grid">
+<article class="sound-card"><a href="https://soundcloud.com/marcos-m-332433031/kueruef-live-at-prisma-berlin" target="_blank" rel="noopener noreferrer" aria-label="KÜRÜF LIVE AT @PRISMA BERLIN"><img src="https://i1.sndcdn.com/artworks-vOeBxjtbB6b9PMzG-3fwoNA-t500x500.png" loading="lazy" width="500" height="500" alt="KÜRÜF LIVE AT @PRISMA BERLIN"></a><h4>KÜRÜF LIVE AT @PRISMA BERLIN</h4><a class="sound-link" href="https://soundcloud.com/marcos-m-332433031/kueruef-live-at-prisma-berlin" target="_blank" rel="noopener noreferrer">SoundCloud</a></article>
+</div>
+</section>
+<section class="dates" id="dates" aria-labelledby="upcoming-title">
+<div class="upcoming-hero">
+<img class="events-photo" src="kuruf-events.jpg" alt="KÜRÜF performing at Prisma" width="1080" height="720" loading="lazy">
+<h2 class="dates-heading" id="upcoming-title">UPCOMING DATES</h2>
+<div class="event-grid" id="upcoming">
+<article class="event-item"><time datetime="2026-12-22">22 Dec 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vMmE0NDVlYmZhZTljODgzZDlmOTQ0ZDU3YjgzZTMzZTRlYWM5ZjBhYS5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x Tuesday Ritual - High on Life Workshop"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vMmE0NDVlYmZhZTljODgzZDlmOTQ0ZDU3YjgzZTMzZTRlYWM5ZjBhYS5wbmc=" alt="Flyer: Klubkneipe x Tuesday Ritual - High on Life Workshop" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x Tuesday Ritual - High on Life Workshop</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2595314" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-12-24">24 Dec 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZTc5OTQ3OWFhM2VhZjdlZTg3YWY2Njg2OTg3NmZiZTgyMDI1MThkMS5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Confluencia - Xmas Edition #03"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZTc5OTQ3OWFhM2VhZjdlZTg3YWY2Njg2OTg3NmZiZTgyMDI1MThkMS5qcGc=" alt="Flyer: Confluencia - Xmas Edition #03" loading="lazy" width="52" height="70"></a><h3>Confluencia - Xmas Edition #03</h3><p class="event-venue">ÆDEN, Berlin</p><a class="event-link" href="https://es.ra.co/events/2603257" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-12-29">29 Dec 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYTJlZGMwMzc4MTcwODEzYjAyNWEzY2FmYjAxNzUzODZjZTcyYzg5Yy5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x Tuesday Ritual - Tarot Readings"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYTJlZGMwMzc4MTcwODEzYjAyNWEzY2FmYjAxNzUzODZjZTcyYzg5Yy5wbmc=" alt="Flyer: Klubkneipe x Tuesday Ritual - Tarot Readings" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x Tuesday Ritual - Tarot Readings</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2595315" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item no-flyer"><time datetime="2027-01-29">29 Jan 2027</time><h3>Fluid Barcelona</h3><p class="event-venue">Barcelona, Spain</p></article>
+</div>
+</div>
+<h2 class="dates-heading past-heading" id="past-title">PAST EVENTS</h2>
+<div class="event-grid" id="past">
+<article class="event-item"><time datetime="2026-12-11">11 Dec 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYzQyZmNkYzk5Y2Y1Njg0Mzk5MTM0NjA2YmE1MjZmNzgwNDcyOWFlNC5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: IPN Cult Berlin - Pop-up Exhibition · Live Performances · Music"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYzQyZmNkYzk5Y2Y1Njg0Mzk5MTM0NjA2YmE1MjZmNzgwNDcyOWFlNC5qcGc=" alt="Flyer: IPN Cult Berlin - Pop-up Exhibition · Live Performances · Music" loading="lazy" width="52" height="70"></a><h3>IPN Cult Berlin - Pop-up Exhibition · Live Performances · Music</h3><p class="event-venue">Acud Macht NEU, Berlin</p><a class="event-link" href="https://es.ra.co/events/2591440" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-12-04">4 Dec 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vNDVmMDRkNjZjNzJiNTBjNzI0OTVjZDNlOTRjMmU3NDlkZGM3OGQ2NS5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: / /: Aedes Groove Sessions: \ \ ___"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vNDVmMDRkNjZjNzJiNTBjNzI0OTVjZDNlOTRjMmU3NDlkZGM3OGQ2NS5wbmc=" alt="Flyer: / /: Aedes Groove Sessions: \ \ ___" loading="lazy" width="52" height="70"></a><h3>/ /: Aedes Groove Sessions: \ \ ___</h3><p class="event-venue">Aedes Bar, Berlin</p><a class="event-link" href="https://es.ra.co/events/2597525" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-11-24">24 Nov 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYWE4MmMzOGQ3ZDMzYjdkZWNjN2U5OWJhYzhmMThhZTU2M2NiMjE3ZC5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x Tuesday Ritual - Dance with Friends Takeover"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYWE4MmMzOGQ3ZDMzYjdkZWNjN2U5OWJhYzhmMThhZTU2M2NiMjE3ZC5wbmc=" alt="Flyer: Klubkneipe x Tuesday Ritual - Dance with Friends Takeover" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x Tuesday Ritual - Dance with Friends Takeover</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2577304" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-11-20">20 Nov 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYmI3MmVlNzFjMTk1NzQ2ZTE1MDkzYTNhMTgyMWUyMTlhZDRhZDVlNi5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: TOGETHER FOR GAZA /// MUSIC FOR HUMANITY"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYmI3MmVlNzFjMTk1NzQ2ZTE1MDkzYTNhMTgyMWUyMTlhZDRhZDVlNi5qcGc=" alt="Flyer: TOGETHER FOR GAZA /// MUSIC FOR HUMANITY" loading="lazy" width="52" height="70"></a><h3>TOGETHER FOR GAZA /// MUSIC FOR HUMANITY</h3><p class="event-venue">Sensorium, Berlin</p><a class="event-link" href="https://es.ra.co/events/2566055" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-11-14">14 Nov 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZWI3ZGNhOGRlNTA2ZGY5YmJkODg2ZDJjMjQwOGRhOGNkNzIxOTlmYi5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Loom Collective Showcase"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZWI3ZGNhOGRlNTA2ZGY5YmJkODg2ZDJjMjQwOGRhOGNkNzIxOTlmYi5wbmc=" alt="Flyer: Loom Collective Showcase" loading="lazy" width="52" height="70"></a><h3>Loom Collective Showcase</h3><p class="event-venue">Aedes Bar, Berlin</p><a class="event-link" href="https://es.ra.co/events/2575748" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-11-12">12 Nov 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGI5ZTYzMjUyZTgyN2IzNThlZTdiMjY5NjFhYmEyZGEzYTk5MmNiNi5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Sssmile Afterhour"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGI5ZTYzMjUyZTgyN2IzNThlZTdiMjY5NjFhYmEyZGEzYTk5MmNiNi5wbmc=" alt="Flyer: Sssmile Afterhour" loading="lazy" width="52" height="70"></a><h3>Sssmile Afterhour</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2569116" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-10-31">31 Oct 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vY2ViYTU5ZWZmZTc0ZGZhOGRlMTBjYjNiMWY2YTIzNTcxMjI3YTgwMC5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: DANCE TO SURVIVE: // HALLOWEEN: //"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vY2ViYTU5ZWZmZTc0ZGZhOGRlMTBjYjNiMWY2YTIzNTcxMjI3YTgwMC5qcGc=" alt="Flyer: DANCE TO SURVIVE: // HALLOWEEN: //" loading="lazy" width="52" height="70"></a><h3>DANCE TO SURVIVE: // HALLOWEEN: //</h3><p class="event-venue">Aedes Bar, Berlin</p><a class="event-link" href="https://es.ra.co/events/2565982" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-10-16">16 Oct 2026</time><a class="event-flyer" href="kitkat-2026-10-16.jpg" target="_blank" rel="noopener noreferrer" aria-label="View flyer: HustlaBall Berlin"><img src="kitkat-2026-10-16.jpg" alt="Flyer: HustlaBall Berlin" loading="lazy" width="52" height="70"></a><h3>HustlaBall Berlin</h3><p class="event-venue">KitKat Club, Berlin</p></article>
+<article class="event-item"><time datetime="2026-10-09">9 Oct 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGJhNjc1MDc2YWE5OWJlMzk0NDVmMjg2NzE1M2Q4MjZlMDZiODUxMy5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: / /: Aedes Groove Sessions: \ \ ___ Birthday Club Edition ___"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGJhNjc1MDc2YWE5OWJlMzk0NDVmMjg2NzE1M2Q4MjZlMDZiODUxMy5qcGc=" alt="Flyer: / /: Aedes Groove Sessions: \ \ ___ Birthday Club Edition ___" loading="lazy" width="52" height="70"></a><h3>/ /: Aedes Groove Sessions: \ \ ___ Birthday Club Edition ___</h3><p class="event-venue">Aedes Bar, Berlin</p><a class="event-link" href="https://es.ra.co/events/2549662" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-10-06">6 Oct 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZWE0Yjk1MDQwMGM4OTdkNmE5OWJjYjAzNDg5ZmVhYjM3NDM2OTk0Ny5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x Tuesday Ritual - Speedconnection with yourself and others"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZWE0Yjk1MDQwMGM4OTdkNmE5OWJjYjAzNDg5ZmVhYjM3NDM2OTk0Ny5wbmc=" alt="Flyer: Klubkneipe x Tuesday Ritual - Speedconnection with yourself and others" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x Tuesday Ritual - Speedconnection with yourself and others</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2548682" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-09-24">24 Sep 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vMTJiMzFmMWRkMDdhNDkwZmY2MjM0MTU2YjM2ZTVhZjRmMGQ2OTA1Yy5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Sssmile Afterhour"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vMTJiMzFmMWRkMDdhNDkwZmY2MjM0MTU2YjM2ZTVhZjRmMGQ2OTA1Yy5wbmc=" alt="Flyer: Sssmile Afterhour" loading="lazy" width="52" height="70"></a><h3>Sssmile Afterhour</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2521708" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-09-15">15 Sep 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOWFlNzBkZDZlYzY0NWEwZTU2OTE2MWE1OGU4MjA2MDA3ZDk2YjY5Mi5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x Tuesday Ritual - Consent is Sexy"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOWFlNzBkZDZlYzY0NWEwZTU2OTE2MWE1OGU4MjA2MDA3ZDk2YjY5Mi5wbmc=" alt="Flyer: Klubkneipe x Tuesday Ritual - Consent is Sexy" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x Tuesday Ritual - Consent is Sexy</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2524431" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-08-11">11 Aug 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGFiZjcyYmJhNDMxNzJhMzAzYTRmMzViMTAyMjhkZTY0ZTYwNTYzYS5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x Tuesday Ritual - Yoga Twerkshop"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGFiZjcyYmJhNDMxNzJhMzAzYTRmMzViMTAyMjhkZTY0ZTYwNTYzYS5wbmc=" alt="Flyer: Klubkneipe x Tuesday Ritual - Yoga Twerkshop" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x Tuesday Ritual - Yoga Twerkshop</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2502508" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-08-09">9 Aug 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vM2NmNjk1ODA1YmE1MzIzYjA2MDg0NzdmMmZhNDk1NjE4OWE5NmI3MC5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x House Cats"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vM2NmNjk1ODA1YmE1MzIzYjA2MDg0NzdmMmZhNDk1NjE4OWE5NmI3MC5wbmc=" alt="Flyer: Klubkneipe x House Cats" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x House Cats</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2502492" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-07-18">18 Jul 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZGZiM2NkNjRhNGVhZDk2NzI1YTljZDhlNTc3MTllZWUzMDI3MDM1NC5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Collective Raves"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZGZiM2NkNjRhNGVhZDk2NzI1YTljZDhlNTc3MTllZWUzMDI3MDM1NC5wbmc=" alt="Flyer: Collective Raves" loading="lazy" width="52" height="70"></a><h3>Collective Raves</h3><p class="event-venue">It&#x27;s a Bar, Berlin</p><a class="event-link" href="https://es.ra.co/events/2492721" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-07-04">4 Jul 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vM2NiNjEyYjRmN2UxN2IyZTM3ZDA2YTFjMmY0ZjRmMjVmYjExZTkxNS5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: SENSO NACHT"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vM2NiNjEyYjRmN2UxN2IyZTM3ZDA2YTFjMmY0ZjRmMjVmYjExZTkxNS5qcGc=" alt="Flyer: SENSO NACHT" loading="lazy" width="52" height="70"></a><h3>SENSO NACHT</h3><p class="event-venue">Sensorium, Berlin</p><a class="event-link" href="https://es.ra.co/events/2464670" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-06-25">25 Jun 2026</time><a class="event-flyer" href="25-jun-2026.png" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Fusion Festival - Lärz"><img src="25-jun-2026.png" alt="Flyer: Fusion Festival - Lärz" loading="lazy" width="52" height="70"></a><h3>Fusion Festival - Lärz</h3><p class="event-venue">Fusion Festival</p></article>
+<article class="event-item"><time datetime="2026-06-13">13 Jun 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vNzgzOTI0MTNkMDQ3ZjRkZTFiNjc5NzYzNjZmNjhiZTAyM2E4MmQ4My5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: r:nøcturn / RAW Techno"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vNzgzOTI0MTNkMDQ3ZjRkZTFiNjc5NzYzNjZmNjhiZTAyM2E4MmQ4My5qcGc=" alt="Flyer: r:nøcturn / RAW Techno" loading="lazy" width="52" height="70"></a><h3>r:nøcturn / RAW Techno</h3><p class="event-venue">Der Weiße Hase, Berlin</p><a class="event-link" href="https://es.ra.co/events/2434755" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-06-13">13 Jun 2026</time><a class="event-flyer" href="kitkat-2026-06-13.jpg" target="_blank" rel="noopener noreferrer" aria-label="View flyer: CarneBall Bizarre | KitKatClubnacht"><img src="kitkat-2026-06-13.jpg" alt="Flyer: CarneBall Bizarre | KitKatClubnacht" loading="lazy" width="52" height="70"></a><h3>CarneBall Bizarre | KitKatClubnacht</h3><p class="event-venue">KitKat Club, Berlin</p></article>
+<article class="event-item"><time datetime="2026-06-12">12 Jun 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZjIxYWIxNTRkZDk0NTljMWVhNDMyNGQ2MTFjYmJlZmZiYTRhZGJlNC5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: SENSO NACHT"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vZjIxYWIxNTRkZDk0NTljMWVhNDMyNGQ2MTFjYmJlZmZiYTRhZGJlNC5qcGc=" alt="Flyer: SENSO NACHT" loading="lazy" width="52" height="70"></a><h3>SENSO NACHT</h3><p class="event-venue">Sensorium, Berlin</p><a class="event-link" href="https://es.ra.co/events/2445279" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-06-06">06 Jun 2026</time><a class="event-flyer" href="https://domovnika.github.io/flyers/Captura%20de%20pantalla%202026-12-04%20a%20las%2018.42.05.png" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Späti Rave - Lowkey Stars"><img src="https://domovnika.github.io/flyers/Captura%20de%20pantalla%202026-12-04%20a%20las%2018.42.05.png" alt="Flyer: Späti Rave - Lowkey Stars" loading="lazy" width="52" height="70"></a><h3>Späti Rave - Lowkey Stars</h3><p class="event-venue">VIP Späti - Pannierstr. 53A, 12047 Berlin</p><a class="event-link" href="https://www.instagram.com/p/DZKzuRKCnO_/?img_index=1" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-06-02">2 Jun 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vMmI4MTUwNjJmMGYxNmJlMjI5ODNiOTlmYzBmOTRkZjJmMDU2YTg5YS5wbmc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x Tuesday Ritual - Transformation Dance Workshop"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vMmI4MTUwNjJmMGYxNmJlMjI5ODNiOTlmYzBmOTRkZjJmMDU2YTg5YS5wbmc=" alt="Flyer: Klubkneipe x Tuesday Ritual - Transformation Dance Workshop" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x Tuesday Ritual - Transformation Dance Workshop</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2453655" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-05-24">24 May 2026</time><a class="event-flyer" href="24-may-2026.jpg" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Berg Werk - Ewerk Erlangen"><img src="24-may-2026.jpg" alt="Flyer: Berg Werk - Ewerk Erlangen" loading="lazy" width="52" height="70"></a><h3>Berg Werk - Ewerk Erlangen</h3><a class="event-link" href="https://www.instagram.com/p/DYeWSnIk2in/" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-05-23">23 May 2026</time><a class="event-flyer" href="23-may-2026.jpg" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Temperamental - Erlangen"><img src="23-may-2026.jpg" alt="Flyer: Temperamental - Erlangen" loading="lazy" width="52" height="70"></a><h3>Temperamental - Erlangen</h3></article>
+<article class="event-item"><time datetime="2026-05-22">22 May 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGIwZGMyODY0YTA5ZTkwZTcwZGI1ZTk1NDNmMzc3YzE4NWM0NDczNS5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Rosie&#x27;s Bar presents: KÜRÜF &amp; Friends Showcase"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGIwZGMyODY0YTA5ZTkwZTcwZGI1ZTk1NDNmMzc3YzE4NWM0NDczNS5qcGc=" alt="Flyer: Rosie&#x27;s Bar presents: KÜRÜF &amp; Friends Showcase" loading="lazy" width="52" height="70"></a><h3>Rosie&#x27;s Bar presents: KÜRÜF &amp; Friends Showcase</h3><p class="event-venue">Rosie&#x27;s Bar, Berlin</p><a class="event-link" href="https://es.ra.co/events/2448194" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-05-17">17 May 2026</time><a class="event-flyer" href="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vMDc4YTQzNTE4Mjg2NzIzY2Y1YWE3MDhlY2NkZTEwMjcyODY0MmNjNy5qcGc=" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klubkneipe x House Cats hosted by Resonance"><img src="https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vMDc4YTQzNTE4Mjg2NzIzY2Y1YWE3MDhlY2NkZTEwMjcyODY0MmNjNy5qcGc=" alt="Flyer: Klubkneipe x House Cats hosted by Resonance" loading="lazy" width="52" height="70"></a><h3>Klubkneipe x House Cats hosted by Resonance</h3><p class="event-venue">Prisma, Berlin</p><a class="event-link" href="https://es.ra.co/events/2434049" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-04-22">22 Apr 2026</time><a class="event-flyer" href="22-apr-2026.jpg" target="_blank" rel="noopener noreferrer" aria-label="View flyer: UNHEARD - Bohnengold"><img src="22-apr-2026.jpg" alt="Flyer: UNHEARD - Bohnengold" loading="lazy" width="52" height="70"></a><h3>UNHEARD - Bohnengold</h3><a class="event-link" href="https://www.instagram.com/p/DXbw4G0CHJv/" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-04-02">02 Apr 2026</time><a class="event-flyer" href="02-apr-2026.jpg" target="_blank" rel="noopener noreferrer" aria-label="View flyer: #1 Aedes Bar Cafe - Groove Sessions"><img src="02-apr-2026.jpg" alt="Flyer: #1 Aedes Bar Cafe - Groove Sessions" loading="lazy" width="52" height="70"></a><h3>#1 Aedes Bar Cafe - Groove Sessions</h3><a class="event-link" href="https://www.instagram.com/p/DWYtQdmCmEb/?img_index=1" target="_blank" rel="noopener noreferrer">Event link</a></article>
+<article class="event-item"><time datetime="2026-03-15">15 Mar 2026</time><a class="event-flyer" href="15-mar-2026.jpg" target="_blank" rel="noopener noreferrer" aria-label="View flyer: Klub Kneipe - Prisma"><img src="15-mar-2026.jpg" alt="Flyer: Klub Kneipe - Prisma" loading="lazy" width="52" height="70"></a><h3>Klub Kneipe - Prisma</h3></article>
+</div>
+</section>
+<section id="booking"><div class="booking-photo-frame" style="position:relative;border-radius:20px;overflow:hidden"><img class="booking-photo" src="booking-prisma.jpg" alt="KÜRÜF at Prisma" width="1536" height="2048" loading="lazy" style="display:block"><div id="other-projects" style="position:absolute;left:5%;top:33%;width:30%;text-align:center;color:#eeeae2;z-index:2;display:flex;flex-direction:column;align-items:center;gap:clamp(3px,1vw,12px)"><div style="font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:clamp(10px,1.8vw,23px);line-height:1">OTHER PROJECTS</div><img alt="Loom Collective" src="booking-loom.png" style="display:block;width:85%;height:auto;max-height:clamp(35px,8vw,100px);object-fit:contain;mix-blend-mode:screen"><a href="https://kurufb2bdomovnika.github.io/" target="_blank" rel="noopener" aria-label="Explore KÜRÜF b2b DOMOVNIKA project" style="display:block;color:inherit;text-decoration:none"><span style="display:block;font-family:Impact,'Arial Black',sans-serif;font-weight:900;letter-spacing:-.045em;line-height:.95;text-transform:uppercase;font-size:clamp(12px,2.7vw,34px)">KÜRÜF B2B<br>DOMOVNIKA</span><span style="display:block;font-size:clamp(8px,1vw,13px);margin-top:4px;text-decoration:underline">Explore project ↗</span></a></div><div style="position:absolute;inset:auto 0 0;text-align:center;padding:clamp(8px,3vw,32px) 12px;background:linear-gradient(transparent,rgba(0,0,0,.65))"><h2 style="width:100%;transform:none;margin:0;text-align:center">BOOKING</h2><a aria-label="Email booking" class="social-icon" style="margin:6px 6px 0" href="mailto:marcos1993maldonado@gmail.com" title="Email booking"><svg aria-hidden="true" fill="none" viewBox="0 0 24 24"><path d="M3 20V5L12 12L21 5V20M3 5L12 12L21 5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path></svg></a><a aria-label="SoundCloud" class="social-icon" style="margin:6px 6px 0" href="https://soundcloud.com/marcos-m-332433031" rel="noopener" target="_blank" title="SoundCloud"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 32 32"><path d="M13 11a7 7 0 0 1 13 3 5 5 0 1 1 1 10H13z"></path><path d="M10 10h1.7v14H10zM7 13h1.6v11H7zM4 15h1.4v8H4zM1 17h1.2v4H1z"></path></svg></a><a aria-label="Instagram" class="social-icon" style="margin:6px 6px 0" href="https://www.instagram.com/kurufdj/" rel="noopener" target="_blank" title="Instagram"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a></div></div></section>
+</main>
+<footer>KÜRÜF · Berlin</footer>
+</body>
+</html>
